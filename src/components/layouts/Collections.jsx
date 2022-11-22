@@ -23,13 +23,13 @@ const Collections = () => {
     <section className="tf-section live-auctions">
       <div className="themesflat-container">
         <div className="col-md-12">
-          <h2 className="tf-title style-1 ct">Collections</h2>
+          <h2 className="tf-title style-1 ct">All Collections</h2>
         </div>
 
         <div className="collection">
           <div className="row">
             {data.length == 0 ? (
-              <h1>No Collections on Marketplace</h1>
+              <h1></h1>
             ) : (
               data.slice(0, visible).map((item, index) => (
                 <div className="col-xl-3 col-lg-3 col-md-6" key={index}>

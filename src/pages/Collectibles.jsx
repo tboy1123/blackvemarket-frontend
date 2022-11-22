@@ -14,7 +14,7 @@ const Collectibles = () => {
           <div className="row">
             <div className="col-md-12">
               <div className="page-title-heading mg-bt-12">
-                <h1 className="heading text-center">Colletions</h1>
+                <h1 className="heading text-center">Collections</h1>
               </div>
               <div className="breadcrumbs style2">
                 <ul>
@@ -22,9 +22,9 @@ const Collectibles = () => {
                     <Link to="/">Home</Link>
                   </li>
                   <li>
-                    <Link to="#">Explore</Link>
+                    <Link to="#">Collections</Link>
                   </li>
-                  <li>Colletions</li>
+                  <li>All Collections</li>
                 </ul>
               </div>
             </div>
