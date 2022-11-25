@@ -86,7 +86,7 @@ const PopularCollectionItem = (props) => (
                 </div>
                 <div className="content collection-title">
                   <h4>
-                    <Link to="/authors-01">
+                    <Link to={`/collection/${props.item.symbol}`}>
                       {props.item.name.length > 25
                         ? props.item.name.substring(0, 25) + "..."
                         : props.item.name}
